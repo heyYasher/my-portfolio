@@ -90,6 +90,30 @@ export const PROJECTS: Project[] = [
     challenge: "Balancing the needs of two distinct user groups within a single cohesive brand.",
     solution: "Shared design system with distinct color-coding for tenant and landlord modules."
   }
+    {
+    id: "p5",
+    title: "Food Management App",
+    category: "Mobile App Design",
+    thumbnail: "https://images.unsplash.com/photo-1512428559083-a40ce10b8857?auto=format&fit=crop&q=80&w=800",
+    description: "Comprehensive property management and tenant portal.",
+    tools: ["Figma", "Swift"],
+    images: ["https://images.unsplash.com/photo-1454165205744-3b78555e5572?auto=format&fit=crop&q=80&w=800"],
+    fullDescription: "A dual-sided app for landlords to manage properties and tenants to pay rent and request maintenance.",
+    challenge: "Balancing the needs of two distinct user groups within a single cohesive brand.",
+    solution: "Shared design system with distinct color-coding for tenant and landlord modules."
+  }
+     {
+    id: "p6",
+    title: "Turk App",
+    category: "Mobile App Design",
+    thumbnail: "https://images.unsplash.com/photo-1512428559083-a40ce10b8857?auto=format&fit=crop&q=80&w=800",
+    description: "Comprehensive property management and tenant portal.",
+    tools: ["Figma", "Swift"],
+    images: ["https://images.unsplash.com/photo-1454165205744-3b78555e5572?auto=format&fit=crop&q=80&w=800"],
+    fullDescription: "A dual-sided app for landlords to manage properties and tenants to pay rent and request maintenance.",
+    challenge: "Balancing the needs of two distinct user groups within a single cohesive brand.",
+    solution: "Shared design system with distinct color-coding for tenant and landlord modules."
+  }
 ];
 
 export const STATS = [

@@ -66,7 +66,7 @@ function App() {
                     <div className="w-8 h-8 bg-mario-yellow border-4 border-black"></div>
                 </div>
                 <p className="text-white font-pixel text-[8px] uppercase tracking-widest leading-loose">
-                  © {new Date().getFullYear()} YASHER BROS. <br/>
+                  © {new Date().getFullYear()} Md Yasher Arafath <br/>
                   DESIGNED WITH <span className="text-mario-red">SUPER POWER</span>.
                 </p>
                 <p className="text-mario-dirt text-[6px] uppercase font-pixel">Nintendo Entertainment System Inspired</p>

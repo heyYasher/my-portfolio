@@ -88,8 +88,8 @@ const Onboarding: React.FC<OnboardingProps> = ({ onComplete }) => {
 
       {phase === 'boot' && (
         <div className="text-white text-[10px] space-y-2 uppercase animate-pulse text-center px-4">
-          <p>© 1995-2025 YASHER BROS.</p>
-          <p>LICENSED BY CREATIVITY INC.</p>
+          <p>© 2023-2026 YASHER BROS.</p>
+          <p>A FUTURE DESIGNER</p>
           <p className="mt-8 text-[6px] text-gray-500">CLICK ANYWHERE TO SKIP BOOT</p>
         </div>
       )}
